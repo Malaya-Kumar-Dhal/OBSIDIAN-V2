@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #09090d;
+  --color-graphite: #111218;
+  --color-surface: #151720;
+  --color-surface-raised: #1c1f2b;
+  --color-hairline: rgba(255, 255, 255, 0.08);
+  --color-violet-accent: #8b5cf6;
+  --color-cyan-accent: #22d3ee;
+  --color-emerald-accent: #10b981;
+  --color-amber-accent: #f59e0b;
+  --color-crimson-accent: #ef4444;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background-color: #09090d;
+    color: #e6e7ee;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    outline: 2px solid #8b5cf6;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.obsidian-glass {
+  background: rgba(17, 18, 24, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.high-contrast-mode {
+  --color-obsidian: #000000;
+  --color-graphite: #0a0a0f;
+  --color-surface: #101018;
+  --color-hairline: rgba(255, 255, 255, 0.24);
+}
+
+.high-contrast-mode .border-white\/\[0\.07\],
+.high-contrast-mode .border-white\/\[0\.08\],
+.high-contrast-mode .border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.28) !important;
+}
+
+.font-scale-lg {
+  font-size: 108%;
+}
+
+.reduced-motion-mode *,
+.reduced-motion-mode *::before,
+.reduced-motion-mode *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* Subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* React Flow dark theme adjustments */
+.react-flow__node {
+  font-family: var(--font-sans);
+}
+
+.react-flow__controls {
+  background: #151720 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4) !important;
+}
+
+.react-flow__controls-button {
+  background: #151720 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  fill: #cbd5e1 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #1c1f2b !important;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

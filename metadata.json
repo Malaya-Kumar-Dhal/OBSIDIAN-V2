@@ -1,0 +1,6 @@
+{
+  "name": "OBSIDIAN",
+  "description": "Experience the Threat. Master the Defence. An interactive AI-powered cybersecurity simulation universe with persistent digital worlds, adaptive characters, branching timelines, and evidence-based investigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
